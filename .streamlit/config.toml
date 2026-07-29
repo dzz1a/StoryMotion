@@ -1,16 +1,10 @@
 [theme]
 base = "dark"
-primaryColor = "#D7A84A"
-backgroundColor = "#080B12"
-secondaryBackgroundColor = "#111724"
-textColor = "#ECE6D8"
+primaryColor = "#D4A84A"              
+backgroundColor = "#0A0E17"           
+secondaryBackgroundColor = "#161D2B"  
+textColor = "#EDE7D9"                
 font = "sans-serif"
-baseRadius = "0.35rem"
-buttonRadius = "0.2rem"
+baseRadius = "0.5rem"
+buttonRadius = "0.25rem"
 showWidgetBorder = true
-
-[server]
-headless = true
-
-[browser]
-gatherUsageStats = false
